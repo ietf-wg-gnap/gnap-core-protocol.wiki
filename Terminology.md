@@ -9,14 +9,33 @@ The editors would expect that we can settle relatively quickly on the terms to b
 
 # External sources
 
-We're listing some resources (related to AuthN and AuthZ) which might help. 
+## Guidance on terminology
+
+Various resources exist, as an example ISO has the habit of providing terminology, and there are even working groups dedicated to defining what is a good terminology [ISO / TC37](https://www.iso.org/committee/48104/x/catalogue/). In the ISO world, this has become even more important since the new high-level structure (there's always a section that contains common terms and core definitions). A non-official [introduction](http://inmyownterms.com/iso-standards-on-terminology/). 
+
+Usually you have : 
+- a term 
+- a definition
+- (optional) examples : useful to provide illustrative context
+- (optional) sources : if reused from elsewhere, possibly with some adaptation to our context (then notes are useful)
+- (optional) notes 
+
+Example : [ISO 27001, section 3](https://www.iso.org/obp/ui/#iso:std:iso-iec:27000:ed-5:v1:en)
+
+In the IETF spec, we also tend to use short names (useful for diagrams). This can be an additional constraint, as it can be quite difficult to come with a unique name (ex: RP  usually means "relying party" in our field, so we wouldn't use that acronym in a different way for our work, otherwise people would easily get confused).  
+
+## Existing references
+
+We're listing some resources (related to AuthN and AuthZ) which might help. Please don't reinvent the wheel unless you really have to. 
 
 * privacy regulations, GDPR, CCPA, [Canada](https://www.privateinternetaccess.com/blog/canada-unveils-its-new-privacy-legislation-with-even-bigger-fines-than-the-gdpr/), [Brazil](https://open.spotify.com/episode/1HCxeywA59dIFQdCcmpch0)
 * [Canadian PCTF](https://canada-ca.github.io/PCTF-CCP/PCTF.html)
 * [IAM index](https://open-measure.atlassian.net/wiki/spaces/DIC/pages/6029607/IAM+Index)
 * I'm not aware of any official terminology for OAuth2 or OpenID, but people/orgs have tried to clarify their understanding, see for instance [Akamai](https://learn.akamai.com/en-us/webhelp/enterprise-application-access/enterprise-application-access/GUID-FCF36D73-A8BD-410E-97DF-7D821B240A2C.html#:~:text=The%20OpenID%20provider%20is%20an,event%20to%20the%20relying%20party)
 
-Feel free to provide additional relevant sources. 
+Feel free to suggest additional relevant sources. 
+
+
 
 # Latest discussion update
 
