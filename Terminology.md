@@ -14,6 +14,7 @@ We're listing some resources which might help.
 * privacy regulations, GDPR, CCPA, [Canada](https://www.privateinternetaccess.com/blog/canada-unveils-its-new-privacy-legislation-with-even-bigger-fines-than-the-gdpr/), [Brazil](https://open.spotify.com/episode/1HCxeywA59dIFQdCcmpch0)
 * [Canadian PCTF](https://canada-ca.github.io/PCTF-CCP/PCTF.html)
 * [IAM index](https://open-measure.atlassian.net/wiki/spaces/DIC/pages/6029607/IAM+Index)
+* I'm not aware of any official terminology for OAuth2 or OpenID, but people/orgs have tried to clarify their understanding, see for instance [Akamai](https://learn.akamai.com/en-us/webhelp/enterprise-application-access/enterprise-application-access/GUID-FCF36D73-A8BD-410E-97DF-7D821B240A2C.html#:~:text=The%20OpenID%20provider%20is%20an,event%20to%20the%20relying%20party)
 
 # Latest discussion update
 
