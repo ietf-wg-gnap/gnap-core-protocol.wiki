@@ -9,7 +9,7 @@ The editors would expect that we can settle relatively quickly on the terms to b
 
 # External sources
 
-We're listing some resources which might help. 
+We're listing some resources (related to AuthN and AuthZ) which might help. 
 
 * privacy regulations, GDPR, CCPA, [Canada](https://www.privateinternetaccess.com/blog/canada-unveils-its-new-privacy-legislation-with-even-bigger-fines-than-the-gdpr/), [Brazil](https://open.spotify.com/episode/1HCxeywA59dIFQdCcmpch0)
 * [Canadian PCTF](https://canada-ca.github.io/PCTF-CCP/PCTF.html)
