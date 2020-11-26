@@ -4,6 +4,17 @@ Feedback is most welcome but here is not the place for detailed discussions, whi
 
 Ultimately we'll convert the output of that work into the core document (after a PR process). 
 
+# The goal
+The editors would expect that we can settle relatively quickly on the terms to be used in the spec, since it provides a conceptual basis. And we also need to get going on the core of the spec. 
+
+# External sources
+
+We're listing some resources which might help. 
+
+* privacy regulations, GDPR, CCPA, [Canada](https://www.privateinternetaccess.com/blog/canada-unveils-its-new-privacy-legislation-with-even-bigger-fines-than-the-gdpr/), [Brazil](https://open.spotify.com/episode/1HCxeywA59dIFQdCcmpch0)
+* [Canadian PCTF](https://canada-ca.github.io/PCTF-CCP/PCTF.html)
+* [IAM index](https://open-measure.atlassian.net/wiki/spaces/DIC/pages/6029607/IAM+Index)
+
 # Latest discussion update
 
 Here we consolidate the latest proposal(s) from the group. 
