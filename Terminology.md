@@ -7,6 +7,9 @@ Ultimately we'll convert the output of that work into the core document (after a
 # The goal
 The editors would expect that we can settle relatively quickly on the terms to be used in the spec, since it provides a conceptual basis. And we also need to get going on the core of the spec. 
 
+# The process
+Discussed over the [IETF mailing list](https://mailarchive.ietf.org/arch/msg/txauth/XfeobMcrycw4TEAIOUkX0El1EWo/)
+
 # External sources
 
 ## Guidance on terminology
