@@ -54,9 +54,9 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * Definition: server that grants privileges to a particular end-user and that provides them to a client in the form of an access token
 
 ### Feedbacks / discussion / questions : 
-* Privilege definition (that we could add as an additional sub-entry): "A privilege is the right to perform an operation (or action) a Resource." See also https://open-measure.atlassian.net/wiki/spaces/DIC/pages/67568310/Privilege+Dictionary+Entry
+* Suggested "privilege" definition (that we would probably add as an additional sub-entry): "A privilege is the right to perform an operation (or action) on a Resource." See also [other def](https://open-measure.atlassian.net/wiki/spaces/DIC/pages/67568310/Privilege+Dictionary+Entry)
 * Note that we don't include claims in the definition (cf OIDC/SSI integration), but since we talk about a "particular end-user" it is assumed somehow  
-* Denis suggested we used "rights and attributes" instead of privileges. right: ability for an end-user to perform a given operation on an object under the control of a RS / attribute: property related to an end-user. [FI] However i don't think one can really speak about granting attributes, except indirectly (ABAC). 
+* Denis suggested we used "rights and attributes" instead of privileges. [FI] However i don't think one can really speak about granting attributes, except indirectly (ABAC). See access token for more on that, where we can be more specific.
 * Do we allow cases such as distributing the AS on a mobile? (in this case we're at the limit of what we call a server)
 
 ## Client 
@@ -67,14 +67,47 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 ### Feedbacks / discussion : 
 * Replaces previously proposed RC, we wouldn't provide a short name.
 * Keep OAuth2 term, but we clarify it
-* [Client instance](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/132 ) 
+* Further discussion on [Client instance](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/132 ) 
 
 ## Resource Server (RS)
 * Definition: server that denies operations on protected resources, unless the client provides valid access tokens issued by an AS
-* Note: a RS is often composed of protected APIs that can be consumed by clients
 
 ### Feedbacks / discussion : 
 * Denis suggest to make explicit that we could have several ASs - "issued by one or more ASs" (also we'd a convention on how to denote plural, e.g. ASs). Not exactly sure right now of the multiple issuance would work, so needs to be clarified. 
+
+## Resource Owner (RO)
+* Definition: physical person acting on its own or representing an organization, that may grant privileges on resources he has authority upon 
+* Note: the act of granting privileges may be manual (i.e. through an interaction) or automatic (i.e. through predefined rules). 
+
+### Feedbacks / discussion
+* As some point we suggested "The RO may decide to remove its consent at any time." Tom provided [useful feedback](https://mailarchive.ietf.org/arch/msg/txauth/n_vDfQGaUO6v56nbXyG5lpDda-M/) on that. Moved to access token.
+
+## End-user
+* Definition: physical person that operates with the client software
+* Note: that physical person may or may not be the same entity as the RO
+
+## Access token
+* Definition: digitally signed data that contains specific rights and/or attributes 
+* Note 1: the access token can be issued to an end-user (usually requiring his authentication) and subsequently refreshed. The AS usually provides a method for the RO to revoke the privileges at any point in time. 
+* Note 2: an access token may act as a capability (i.e. bearer token) or require an additional authentication by binding to a key (i.e. bound token)
+
+### Feedbacks / discussion
+* Would require the subdefinitions right: ability for an end-user to perform a given operation (or action) on a resource (or object) under the control of a RS / attribute: property related to an end-user.  
+* Note 2 is here in relationship with [PR 129](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/129)
+
+## Grant 
+* Definition (verb): to permit, as a privilege given to an end-user to exercice some rights and/or assert attributes during a specific duration
+* Definition (noun): the act of granting
+
+## Key
+* Definition: public cryptographic binding a request to the holder of a private key, used by the protocol entities (AS, RS, client instance, bound token, etc.) to identify themselves. 
+* Note: a key can be rotated or revoked by its holder. The protocol supports the update of the key information.
+
+### Feedbacks / discussion
+* Denis thinks the term "key" is well understood and doesn't need to be defined. Yet, I tend to believe we'd gain to keep it. First the generic term "key" may be many things : symmetric/asymmetric, public/private, etc. It's also useful to explain its use in the protocol
+
+## Resource
+* Definition: protected API served by a RS and accessed by a client, if and only if a valid access token is provided
 
 # Current spec 
 
