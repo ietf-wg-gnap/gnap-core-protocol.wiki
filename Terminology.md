@@ -73,14 +73,14 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * Definition: server that denies operations on protected resources, unless the client provides valid access tokens issued by an AS
 
 ### Feedbacks / discussion : 
-* Denis suggest to make explicit that we could have several ASs - "issued by one or more ASs" (also we'd a convention on how to denote plural, e.g. ASs). Not exactly sure right now of the multiple issuance would work, so needs to be clarified. 
+* Denis suggests to make explicit that we could have several ASs - "issued by one or more ASs" (also we'd need a convention on how to denote plural, e.g. ASs). Not exactly sure right now of the multiple issuance would work, so needs to be clarified. Also not sure if that's even necessary (do we lack in generality if we keep the singular?)
 
 ## Resource Owner (RO)
 * Definition: physical person acting on its own or representing an organization, that may grant privileges on resources he has authority upon 
 * Note: the act of granting privileges may be manual (i.e. through an interaction) or automatic (i.e. through predefined rules). 
 
 ### Feedbacks / discussion
-* As some point we suggested "The RO may decide to remove its consent at any time." Tom provided [useful feedback](https://mailarchive.ietf.org/arch/msg/txauth/n_vDfQGaUO6v56nbXyG5lpDda-M/) on that. Moved to access token.
+* As some point we suggested "The RO may decide to remove its consent at any time." Tom provided [useful feedback](https://mailarchive.ietf.org/arch/msg/txauth/n_vDfQGaUO6v56nbXyG5lpDda-M/) on that. Moved to access token where it fits more naturally.
 
 ## End-user
 * Definition: physical person that operates with the client software
