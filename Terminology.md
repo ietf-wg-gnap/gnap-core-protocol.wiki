@@ -44,14 +44,37 @@ Feel free to suggest additional relevant sources.
 
 # Decisions
 
-We won't integrate new terms without first having a dedicated issue and consensus. Cf [case of IS](https://mailarchive.ietf.org/arch/msg/txauth/1b74Y0E1RMW42wjwpkhsrRPjRBE/)
+We won't integrate new terms without first having a dedicated issue and consensus. Cf [case of IS](https://mailarchive.ietf.org/arch/msg/txauth/1b74Y0E1RMW42wjwpkhsrRPjRBE/) and see #133
 
 # Latest discussion update
 
-Here we consolidate the latest proposal(s) from the group. 
+Here we consolidate the latest proposal(s) from the group. We also include the discussion items (individual feedbacks).
 
+## Authorization Server (AS)
+* Definition: server that grants privileges to a particular end-user and that provides them to a client in the form of an access token
 
+### Feedbacks / discussion / questions : 
+* Privilege definition (that we could add as an additional sub-entry): "A privilege is the right to perform an operation (or action) a Resource." See also https://open-measure.atlassian.net/wiki/spaces/DIC/pages/67568310/Privilege+Dictionary+Entry
+* Note that we don't include claims in the definition (cf OIDC/SSI integration), but since we talk about a "particular end-user" it is assumed somehow  
+* Denis suggested we used "rights and attributes" instead of privileges. right: ability for an end-user to perform a given operation on an object under the control of a RS / attribute: property related to an end-user. [FI] However i don't think one can really speak about granting attributes, except indirectly (ABAC). 
+* Do we allow cases such as distributing the AS on a mobile? (in this case we're at the limit of what we call a server)
 
+## Client 
+* Definition: application used by an end-user to interact with an AS or a RS
+* Note: this specification differentiates between a specific instance (the client instance, identified by its public key) and the software running the instance (the client software). For some kinds of client software, there could be many instances of a single piece of client software.
+* Example: a client can be a mobile application, a web application, etc.
+
+### Feedbacks / discussion : 
+* Replaces previously proposed RC, we wouldn't provide a short name.
+* Keep OAuth2 term, but we clarify it
+* [Client instance](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/132 ) 
+
+## Resource Server (RS)
+* Definition: server that denies operations on protected resources, unless the client provides valid access tokens issued by an AS
+* Note: a RS is often composed of protected APIs that can be consumed by clients
+
+### Feedbacks / discussion : 
+* Denis suggest to make explicit that we could have several ASs - "issued by one or more ASs" (also we'd a convention on how to denote plural, e.g. ASs). Not exactly sure right now of the multiple issuance would work, so needs to be clarified. 
 
 # Current spec 
 
