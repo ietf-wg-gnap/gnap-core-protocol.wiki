@@ -70,7 +70,7 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * Further discussion on [Client instance](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/132 ) 
 
 ## Resource Server (RS)
-* Definition: server that denies operations on protected resources, unless the client provides valid access tokens issued by an AS
+* Definition: server that provides operations on protected resources; such operations require that the client provides valid access tokens issued by an AS
 
 ### Feedbacks / discussion : 
 * Denis suggests to make explicit that we could have several ASs - "issued by one or more ASs" (also we'd need a convention on how to denote plural, e.g. ASs). Not exactly sure right now of the multiple issuance would work, so needs to be clarified. Also not sure if that's even necessary (do we lack in generality if we keep the singular?)
