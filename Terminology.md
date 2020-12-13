@@ -96,7 +96,7 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * Note 2 is here in relationship with [PR 129](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/129)
 
 ## Grant 
-* Definition (verb): to permit, as a privilege given to an end-user to exercice some rights and/or assert attributes during a specific duration
+* Definition (verb): to permit, as a privilege given to an end-user to exercise some rights and/or assert attributes during a specific duration
 * Definition (noun): the act of granting
 
 ## Key
