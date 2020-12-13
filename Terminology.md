@@ -99,12 +99,13 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * Definition (verb): to permit, as a privilege given to an end-user to exercise some rights and/or assert attributes during a specific duration
 * Definition (noun): the act of granting
 
-## Key
+## Key -> will be removed from the terminology (except if majority says otherwise)
 * Definition: public cryptographic binding a request to the holder of a private key, used by the protocol entities (AS, RS, client instance, bound token, etc.) to identify themselves. 
 * Note: a key can be rotated or revoked by its holder. The protocol supports the update of the key information.
 
 ### Feedbacks / discussion
 * Denis thinks the term "key" is well understood and doesn't need to be defined. Yet, I tend to believe we'd gain to keep it. First the generic term "key" may be many things : symmetric/asymmetric, public/private, etc. It's also useful to explain its use in the protocol
+* same kind of feedback from Tom: "do not belong in the terminology but in a normative section or the introduction". 
 
 ## Resource
 * Definition: protected API served by a RS and accessed by a client, if and only if a valid access token is provided
