@@ -83,8 +83,8 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * As some point we suggested "The RO may decide to remove its consent at any time." Tom provided [useful feedback](https://mailarchive.ietf.org/arch/msg/txauth/n_vDfQGaUO6v56nbXyG5lpDda-M/) on that. Moved to access token where it fits more naturally.
 
 ## End-user
-* Definition: physical person that operates with the client software
-* Note: that physical person may or may not be the same entity as the RO
+* Definition: natural person that operates with the client software
+* Note: that natural person may or may not be the same entity as the RO
 
 ## Access token
 * Definition: digitally signed data that contains specific rights and/or attributes 
