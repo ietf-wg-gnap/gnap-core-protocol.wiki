@@ -25,6 +25,10 @@ Usually you have :
 
 Example : [ISO 27001, section 3](https://www.iso.org/obp/ui/#iso:std:iso-iec:27000:ed-5:v1:en)
 
+The ISO rules for drafting definitions are in the ISO/IEC Directives, Part 2 (edition 2018):
+_16.5.6    Definitions_
+_The definition shall be written in such a form that it can replace the term in its context. It shall not start with an article (“the”, “a”) nor end with a full stop. A definition shall not take the form of, or contain, a requirement. Only one definition per terminological entry is allowed. If a term is used to define more than one concept, a separate terminological entry shall be created for each concept and the domain shall be included in angle brackets before the definition. Circular definitions, which repeat the term being defined, are not allowed._
+
 In the IETF spec, we also tend to use short names (useful for diagrams). This can be an additional constraint, as it can be quite difficult to come with a unique name (ex: RP  usually means "relying party" in our field, so we wouldn't use that acronym in a different way for our work, otherwise people would easily get confused).  
 
 ## Existing references
