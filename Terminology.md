@@ -42,11 +42,15 @@ We're listing some resources (related to AuthN and AuthZ) which might help. Plea
 
 Feel free to suggest additional relevant sources. 
 
+# Decisions
 
+We won't integrate new terms without first having a dedicated issue and consensus. Cf [case of IS](https://mailarchive.ietf.org/arch/msg/txauth/1b74Y0E1RMW42wjwpkhsrRPjRBE/)
 
 # Latest discussion update
 
 Here we consolidate the latest proposal(s) from the group. 
+
+
 
 
 # Current spec 
