@@ -76,7 +76,7 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * Denis suggests to make explicit that we could have several ASs - "issued by one or more ASs" (also we'd need a convention on how to denote plural, e.g. ASs). Not exactly sure right now of the multiple issuance would work, so needs to be clarified. Also not sure if that's even necessary (do we lack in generality if we keep the singular?)
 
 ## Resource Owner (RO)
-* Definition: person acting on its own or representing an organization, that may grant privileges on resources he has authority upon 
+* Definition: personal or organizational entity that may grant privileges on resources it has authority upon
 * Note: the act of granting privileges may be manual (i.e. through an interaction) or automatic (i.e. through predefined rules). 
 
 ### Feedbacks / discussion
