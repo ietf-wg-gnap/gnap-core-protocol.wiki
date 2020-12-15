@@ -60,7 +60,7 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 * Do we allow cases such as distributing the AS on a mobile? (in this case we're at the limit of what we call a server)
 
 ## Client 
-* Definition: application used by an end-user to interact with an AS or a RS
+* Definition: application that consumes resources from one or several RSs, possibly requiring a negotiation of access privileges with one or several ASs.
 * Note: this specification differentiates between a specific instance (the client instance, identified by its public key) and the software running the instance (the client software). For some kinds of client software, there could be many instances of a single piece of client software.
 * Example: a client can be a mobile application, a web application, etc.
 
