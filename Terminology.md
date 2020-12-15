@@ -110,6 +110,14 @@ Here we consolidate the latest proposal(s) from the group. We also include the d
 ## Resource
 * Definition: protected API served by a RS and accessed by a client, if and only if a valid access token is provided
 
+## Subject Information
+* Definition: claim asserted locally by an AS about a person, organization or device
+* Source:  https://tools.ietf.org/html/draft-ietf-secevent-subject-identifiers-06 (unless we plan to use something specific to GNAP)
+
+### Feedbacks / discussion
+* Might require a definition for subject (i.e. person, organization or device), but it seems redundant with entity. Either we use subject elsewhere or we change to entity information 
+* And for claim: a statement about a subject/entity
+
 # Current spec 
 
 Here we find all the terms and definitions from the current version of the draft (01), as a reference. 
