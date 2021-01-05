@@ -51,72 +51,50 @@ We won't integrate new terms without first having a dedicated issue and consensu
 Here we consolidate the latest proposal(s) from the group. We also include the discussion items (individual feedbacks).
 
 ## Authorization Server (AS)
-* Definition: server that grants privileges to a particular end-user and that provides them to a client in the form of an access token
-
-### Feedbacks / discussion / questions : 
-* Suggested "privilege" definition (that we would probably add as an additional sub-entry): "A privilege is the right to perform an operation (or action) on a Resource." See also [other def](https://open-measure.atlassian.net/wiki/spaces/DIC/pages/67568310/Privilege+Dictionary+Entry)
-* Note that we don't include claims in the definition (cf OIDC/SSI integration), but since we talk about a "particular end-user" it is assumed somehow  
-* Denis suggested we used "rights and attributes" instead of privileges. [FI] However i don't think one can really speak about granting attributes, except indirectly (ABAC). See access token for more on that, where we can be more specific.
-* Do we allow cases such as distributing the AS on a mobile? (in this case we're at the limit of what we call a server)
+server that grants privileges to a particular end-user and that provides them to a client in the form of an access token.
 
 ## Client 
-* Definition: application that consumes resources from one or several RSs, possibly requiring a negotiation of access privileges with one or several ASs.
-* Note: this specification differentiates between a specific instance (the client instance, identified by its public key) and the software running the instance (the client software). For some kinds of client software, there could be many instances of a single piece of client software.
-* Example: a client can be a mobile application, a web application, etc.
-
-### Feedbacks / discussion : 
-* Replaces previously proposed RC, we wouldn't provide a short name.
-* Keep OAuth2 term, but we clarify it
-* Further discussion on [Client instance](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/132 ) 
+application operated by an end-user that consumes resources from one or several RSs, possibly requiring access privileges from one or several ASs. Note: this specification differentiates between a specific instance (the Client instance, identified by its public key) and the software running the instance (the Client software). For some kinds of Client software, there could be many instances of a single piece of Client software. Example: a Client can be a mobile application, a web application, etc.
 
 ## Resource Server (RS)
-* Definition: server that provides operations on protected resources; such operations require that the client provides valid access tokens issued by an AS
-
-### Feedbacks / discussion : 
-* Denis suggests to make explicit that we could have several ASs - "issued by one or more ASs" (also we'd need a convention on how to denote plural, e.g. ASs). Not exactly sure right now of the multiple issuance would work, so needs to be clarified. Also not sure if that's even necessary (do we lack in generality if we keep the singular?)
+server that provides operations on resources where protected operations require that the client provides one or more valid access tokens issued by one or more ASs.
 
 ## Resource Owner (RO)
-* Definition: personal or organizational entity that may grant privileges on resources it has authority upon
-* Note: the act of granting privileges may be manual (i.e. through an interaction) or automatic (i.e. through predefined rules). 
-
-### Feedbacks / discussion
-* As some point we suggested "The RO may decide to remove its consent at any time." Tom provided [useful feedback](https://mailarchive.ietf.org/arch/msg/txauth/n_vDfQGaUO6v56nbXyG5lpDda-M/) on that. Moved to access token where it fits more naturally.
+subject entity that may grant or deny operations on resources it has authority upon. Note: the act of granting or denying an operation may be manual (i.e. through an interaction with a physical person) or automatic (i.e. through predefined organizational rules).
 
 ## End-user
-* Definition: natural person that operates with the client software
-* Note: that natural person may or may not be the same entity as the RO
+natural person that operates with the client software. Note: that natural person may or may not be the same entity as the RO. When it is explicit that the end-user and the RO are the same entity, the generic term user may be used.
 
-## Access token
-* Definition: digitally signed data that contains specific rights and/or attributes 
-* Note 1: the access token can be issued to an end-user (usually requiring his authentication) and subsequently refreshed. The AS usually provides a method for the RO to revoke the privileges at any point in time. 
-* Note 2: an access token may act as a capability (i.e. bearer token) or require an additional authentication by binding to a key (i.e. bound token)
+## Attribute
+characteristics related to an end-user.
 
-### Feedbacks / discussion
-* Would require the subdefinitions right: ability for an end-user to perform a given operation (or action) on a resource (or object) under the control of a RS / attribute: property related to an end-user.  
-* Note 2 is here in relationship with [PR 129](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/129)
+## Access Token
+digitally signed data that contains specific rights and/or attributes. Note: an access token can be first issued to an end-user (usually requiring his authentication) and subsequently refreshed.
 
-## Grant 
-* Definition (verb): to permit, as a privilege given to an end-user to exercise some rights and/or assert attributes during a specific duration
-* Definition (noun): the act of granting
+## Claim
+statement about a subject.
 
-## Key -> will be removed from the terminology (except if majority says otherwise)
-* Definition: public cryptographic binding a request to the holder of a private key, used by the protocol entities (AS, RS, client instance, bound token, etc.) to identify themselves. 
-* Note: a key can be rotated or revoked by its holder. The protocol supports the update of the key information.
+## Grant
+(verb): to permit an end-user to exercise some rights and/or to assert some attributes at a specific time and during a specific duration. (noun): the act of granting.
 
-### Feedbacks / discussion
-* Denis thinks the term "key" is well understood and doesn't need to be defined. Yet, I tend to believe we'd gain to keep it. First the generic term "key" may be many things : symmetric/asymmetric, public/private, etc. It's also useful to explain its use in the protocol
-* same kind of feedback from Tom: "do not belong in the terminology but in a normative section or the introduction". 
+## Privilege
+right or attribute associated with an end-user.
 
 ## Resource
-* Definition: protected API served by a RS and accessed by a client, if and only if a valid access token is provided
+public or protected resource from a RS.
+
+## Protected Resource
+protected API (Application Programming Interface) served by a RS and that can be accessed by a client, if and only if a valid access token is provided.
+
+## Right
+ability given to an end-user to perform a given operation on a resource under the control of a RS.
+
+## Subject Entity
+person, organization or device.
 
 ## Subject Information
-* Definition: claim asserted locally by an AS about a person, organization or device
-* Source:  https://tools.ietf.org/html/draft-ietf-secevent-subject-identifiers-06 (unless we plan to use something specific to GNAP)
+claim asserted locally by an AS about a subject entity.
 
-### Feedbacks / discussion
-* Might require a definition for subject (i.e. person, organization or device), but it seems redundant with entity. Either we use subject elsewhere or we change to entity information 
-* And for claim: a statement about a subject/entity
 
 # Current spec 
 
