@@ -16,5 +16,5 @@ Github provides a fairly intuitive user interface, from which you can view files
 
 ## Reference documents
 
-* Scott Chacon's [git internals](https://github.blog/2013-09-20-git-internals-pdf-open-sourced/) remains highly relevant.
+* Scott Chacon's [git internals](https://github.com/pluralsight/git-internals-pdf/raw/master/drafts/peepcode-git.pdf) remains highly relevant.
 * Made a command mistake? [ohshitgit](https://ohshitgit.com/) might ease your pain.
