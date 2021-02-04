@@ -74,6 +74,18 @@ Committing a change proposal doesn't mean it will be accepted. Your proposal get
 ### Command line instructions
 The process for committing a change requires the use of the CLI (see dependencies). 
 
+1. To make sure you don't break anything, please [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project into a personal github repository (https://github.com/<YourUserName>/gnap-core-protocol)
+2. clone it locally (i.e. on your computer) 'git clone https://github.com/<YourUserName>/gnap-core-protocol'
+3. create a new branch (ideally name it so that it is clear which issue is concerned, like issue_XXX, XXX being its number) 'git checkout -b issue_XXX' 
+4. create a new remote for the upstream repo 'git remote add upstream https://github.com/ietf-wg-gnap/gnap-core-protocol'
+4. make the changes to the specification, using your prefered editor
+5. build locally the HTML and check that the file displays correctly
+6. commit the changes using git add / git commit -m 
+7. push to create the PR 'git push -u origin issue_XXX'
+
+If people make comments that you want to take into account, you can commit the changes again and they will appear in the PR. 
+
+Before working on your next PR, you can [refresh the forked repository](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) and follow the steps again.
 
 ## Temporary HTML preview / official drafts
 The editors have put an automatic process in place that uses github actions. Each commit will spawn a new build process, so that the markdown file renders an HTML preview deployed on netlify. This is for convenience only. 
@@ -83,6 +95,7 @@ Please only refer to official drafts (published on https://datatracker.ietf.org/
 
 * Scott Chacon's [git internals](https://github.com/pluralsight/git-internals-pdf/raw/master/drafts/peepcode-git.pdf) remains highly relevant.
 * Made a command mistake? [ohshitgit](https://ohshitgit.com/) might ease your pain.
+* Steps related to [creating a PR](https://opensource.com/article/19/7/create-pull-request-github)
 * Github training [manual](https://githubtraining.github.io/training-manual/#/)
 * Github [documentation](https://docs.github.com/en/github/getting-started-with-github)
 * A introduction [video](https://youtu.be/nhNq2kIvi9s)
