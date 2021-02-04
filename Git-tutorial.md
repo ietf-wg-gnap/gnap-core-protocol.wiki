@@ -56,7 +56,9 @@ But once you clarified what you expect, feel free to open a new issue:
 
 ### Reviewing a PR
 A PR means that a commit of the specification document has been made. So there's a process to review it.
-Github provides tools to make diffs between versions, in [green ++ and red --](https://github.community/t/what-are-the-green-and-red-symbols/1716). 
+Github provides tools to make diffs between versions, in [green ++ and red --](https://github.community/t/what-are-the-green-and-red-symbols/1716) and an editor to make your review (either for the global PR or on specific lines).
+
+The editors of the PR may commit new changes to take into account those feedbacks, in which case new versions of the files will appear. When consensus is achieved, the PR will be flaged as pending merged, and merged after 7 days if no further comment is made.
 
 ## Committing a change
 
