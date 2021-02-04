@@ -33,8 +33,8 @@ You may :
 * star it: it measures the "popularity" of the project. A star is always appreciated.
 * fork: use this when you want to clone the project into your own personal repository. This is useful to get a local version that you can open into your editor of choice (e.g. Visual Studio, Atom, whatever), make changes, and commit. The readme describes how you can build locally the HTML files (through docker).
 
-### Tabulations
-This means that the most common operations can already be managed through their web interface, most actions are available through the tabulations on the top of the screen.
+### GitHub Interface Tabs
+This means that the most common operations can already be managed through their web interface, most actions are available through the tabs on the top of the screen.
 
 In particular, you'be using the following tabs:
 
@@ -83,7 +83,7 @@ The process for committing a change requires the use of the CLI (see dependencie
 6. commit the changes using git add / git commit -m 
 7. push to create the PR 'git push -u origin issue_XXX'
 
-It will appear in the Pull request tabulation, so that people can comment. You may also allocate specific reviewers to your PR.
+It will appear in the Pull request tab, so that people can comment. You may also allocate specific reviewers to your PR.
 If people make comments that you want to take into account, you can commit the changes again and they will appear in the PR. 
 
 Before working on your next PR, you can [refresh the forked repository](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) and follow the steps again.
