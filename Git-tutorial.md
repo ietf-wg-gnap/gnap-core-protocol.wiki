@@ -1,6 +1,6 @@
 # Git tutorial 
 This page is here to help you participate in the GNAP project. 
-Git is a versioning control system that helps when many contributors work simultaneously on a project. Github is a centralized service (managed by Microsoft) built on top of git and that provides ergonomic tooling, especially for issue management.
+Git is a versioning control system that helps when many contributors work simultaneously on a project. Github is a centralized service (managed by Microsoft) built on top of git and that provides ergonomic tooling, especially for issue management. It also allow a better governance of the project, as it allows transparency in the design decisions, based on an extensive auditing trail (all commits are versioned). 
 
 How github is used within the group -> To be completed by chairs 
 
@@ -78,4 +78,4 @@ Please only refer to official drafts (published on https://datatracker.ietf.org/
 * Made a command mistake? [ohshitgit](https://ohshitgit.com/) might ease your pain.
 * Github training [manual](https://githubtraining.github.io/training-manual/#/)
 * Github [documentation](https://docs.github.com/en/github/getting-started-with-github)
-* A tutorial [video](https://youtu.be/nhNq2kIvi9s)
+* A introduction [video](https://youtu.be/nhNq2kIvi9s)
