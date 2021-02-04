@@ -24,7 +24,7 @@ There's a fair amount of specific vocabulary, on [git](https://git-scm.com/docs/
 
 The terms which are most important: issue, PR (pull request), clone/fork, commit, branch.
 
-In this document, we also differentiate between editors (i.e. maintainers) and the rest of the users.
+In this document, we also differentiate between editors (i.e. maintainers) and the rest of the users. We focus on users, there may be additional tools to consider for editors (for instance github actions).
  
 ## Graphical interface
 Github provides a fairly intuitive user interface, from which you can view files, issues, PR etc. 
