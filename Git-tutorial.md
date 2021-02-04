@@ -40,7 +40,7 @@ In particular, you'be using the following tabs:
 
 * Code: it's where you find the source files on which commits are made, especially draft-ietf-gnap-core-protocol.md which is the document that gets edited. The readme file explains how you can build locally the project (useful to generate locally an HTML version; please note that derived files are not committed to the repo). For a more advanced usage, you can view a specific version based on branches (main being the official one, but there can be branches dedicated to a specific work) or tags (to refer to a specific version).
 
-* Issues: that's most likely the place where you'll spend most of your time. You can search for issues (through text search or based on tags), participate in the discussion by commenting one issue, open new issues (look for the green button). Please also note that you can subscribe to issues, to be notified when there a new comment.
+* Issues: that's most likely the place where you'll spend most of your time. You can search for issues (through text search or based on tags), participate in the discussion by commenting one issue, open new issues (look for the green button). Please also note that you can subscribe to issues, to be notified when there is a new comment.
 
 * Pull requests: that's where changes to draft-ietf-gnap-core-protocol.md are proposed and reviewed. If rough consensus is achieved, the change will be merged with the previous version, on the main branch.
 
