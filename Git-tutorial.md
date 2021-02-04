@@ -6,9 +6,14 @@ How github is used within the group -> To be completed by chairs
 
 Please note that our use of github is simplified, as we have one main file called draft-ietf-gnap-core-protocol.md where changes are made. 
 
-## Requirement
+## Dependancies
+
+### Github account (mandatory)
 You should have (or create) a github account. 
 Note that github has announced passwords will be deprecated and mandate the use of [personal tokens or SSH key](https://dev.to/thenerdsuperuser/github-deprecates-password-authentication-part-1-447g) will be required.
+
+### Docker (optional)
+See [building instructions](https://github.com/ietf-wg-gnap/gnap-core-protocol#building-instructions), the easiest is to have docker installed. But you can also have all build dependancies installed on your computer if you prefer.
 
 ## Vocabulary
 There's a fair amount of specific vocabulary, on [git](https://git-scm.com/docs/gitglossary) and [github](https://docs.github.com/en/github/getting-started-with-github/github-glossary).
@@ -20,7 +25,7 @@ Github provides a fairly intuitive user interface, from which you can view files
 You may : 
 * watch the project: this corresponds to high level notifications, but you can also choose to follow specific issue if you want to avoid to much distraction
 * star it: it measures the "popularity" of the project. A star is always appreciated.
-* fork: use this when you want to clone the project into your own personal repository.
+* fork: use this when you want to clone the project into your own personal repository. This is useful to get a local version that you can open into your editor of choice (e.g. Visual Studio, Atom, whatever), make changes, and commit. The readme describes how you can build locally the HTML files (through docker).
 
 ### Tabulations
 This means that the most common operations can already be managed through their web interface, most actions are available through the tabulations on the top of the screen.
@@ -39,7 +44,8 @@ Here again participating in discussions generally requires little knowledge of g
 
 ### Commenting on existing open issues
 You first need to be logged-in and open an issue. Each issue is assigned a specific URL and identifier. It also has a title, and a follow-up discussion.
-You can comment through the text editor. Remember that it is based on markdown, so you have shortcuts to reference other issues (#), other users (@), link to URLs, etc. 
+You can comment through the text editor. Remember that it is based on markdown, so you have shortcuts to reference other issues (#), other users (@), link to URLs ([desc](link)), etc. Please refer to the [styling guide for more information](https://guides.github.com/features/mastering-markdown/).
+
 You can edit your comment if necessary. 
 
 ### Creating a new issue
@@ -47,6 +53,10 @@ Remember that general discussion should be on the IETF mailing list. It's often 
 But once you clarified what you expect, feel free to open a new issue:
 * Please check first that it doesn't exist already, before you create a new issue. 
 * Please be as specific as possible.
+
+### Reviewing a PR
+A PR means that a commit of the specification document has been made. So there's a process to review it.
+Github provides tools to make diffs between versions, in [green ++ and red --](https://github.community/t/what-are-the-green-and-red-symbols/1716). 
 
 ## Committing a change
 
