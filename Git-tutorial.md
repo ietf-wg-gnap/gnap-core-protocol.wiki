@@ -4,13 +4,17 @@ Git is a versioning control system that helps when many contributors work simult
 
 How github is used within the group -> To be completed by chairs 
 
-Please note that our use of github is simplified, as we have one main file called draft-ietf-gnap-core-protocol.md where changes are made. 
+Please note that our use of github is simplified, as we have one main file called draft-ietf-gnap-core-protocol.md where changes are made. We don't detail all the possibilities provided by git or github.
 
-## Dependancies
+## Dependencies
 
 ### Github account (mandatory)
 You should have (or create) a github account. 
 Note that github has announced passwords will be deprecated and mandate the use of [personal tokens or SSH key](https://dev.to/thenerdsuperuser/github-deprecates-password-authentication-part-1-447g) will be required.
+
+### Git and/or Github CLI (optional)
+The [git CLI](https://git-scm.com/downloads) or the [github CLI](https://cli.github.com/) are available for download on your computer. The difference between the 2 CLIs is that github CLI provides support for features specific to github (e.g. issues).
+Commands are required if you want to commit changes. 
 
 ### Docker (optional)
 See [building instructions](https://github.com/ietf-wg-gnap/gnap-core-protocol#building-instructions), the easiest is to have docker installed. But you can also have all build dependancies installed on your computer if you prefer.
@@ -66,7 +70,8 @@ The editors of the PR may commit new changes to take into account those feedback
 Committing a change proposal doesn't mean it will be accepted. Your proposal gets into a workflow called PR (pull request). After this review, changes may be merged into the core specification, and the related issues and PR are closed. The editors are the one managing this workflow to make sure the text remains consistent, and systematically inform the members of the working group via the IETF mailing list.
 
 ### Command line instructions
-The process for committing a change requires the use of the github CLI. 
+The process for committing a change requires the use of the CLI (see dependencies). 
+
 
 ## Temporary HTML preview / official drafts
 The editors have put an automatic process in place that uses github actions. Each commit will spawn a new build process, so that the markdown file renders an HTML preview deployed on netlify. This is for convenience only. 
