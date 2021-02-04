@@ -23,6 +23,8 @@ See [building instructions](https://github.com/ietf-wg-gnap/gnap-core-protocol#b
 There's a fair amount of specific vocabulary, on [git](https://git-scm.com/docs/gitglossary) and [github](https://docs.github.com/en/github/getting-started-with-github/github-glossary).
 
 The terms which are most important: issue, PR (pull request), clone/fork, commit, branch.
+
+In this document, we also differentiate between editors (i.e. maintainers) and the rest of the users.
  
 ## Graphical interface
 Github provides a fairly intuitive user interface, from which you can view files, issues, PR etc. 
