@@ -59,8 +59,8 @@ The editors manage the status of the issue, and gather consensus before closing.
 ### Creating a new issue
 Remember that general discussion should be on the IETF mailing list. It's often a better process to first discuss your concerns there, before opening new issues. 
 But once you clarified what you expect, feel free to open a new issue:
-* Please check first that it doesn't exist already, before you create a new issue. 
-* Please be as specific as possible.
+* Please check first that it doesn't exist already (otherwise comment on the existing one)
+* Please be as specific as possible
 
 ### Reviewing a PR
 A PR means that a commit of the specification document has been made. So there's a process to review it.
