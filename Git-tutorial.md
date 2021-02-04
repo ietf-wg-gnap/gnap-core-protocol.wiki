@@ -77,3 +77,5 @@ Please only refer to official drafts (published on https://datatracker.ietf.org/
 * Scott Chacon's [git internals](https://github.com/pluralsight/git-internals-pdf/raw/master/drafts/peepcode-git.pdf) remains highly relevant.
 * Made a command mistake? [ohshitgit](https://ohshitgit.com/) might ease your pain.
 * Github training [manual](https://githubtraining.github.io/training-manual/#/)
+* Github [documentation](https://docs.github.com/en/github/getting-started-with-github)
+* A tutorial [video](https://youtu.be/nhNq2kIvi9s)
