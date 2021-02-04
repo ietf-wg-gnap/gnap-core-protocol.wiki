@@ -6,15 +6,62 @@ How github is used within the group -> To be completed by chairs
 
 Please note that our use of github is simplified, as we have one main file called draft-ietf-gnap-core-protocol.md where changes are made. 
 
-### Requirement
+## Requirement
 You should have (or create) a github account. 
+Note that github has announced passwords will be deprecated and mandate the use of [personal tokens or SSH key](https://dev.to/thenerdsuperuser/github-deprecates-password-authentication-part-1-447g) will be required.
 
-### Graphical interface
+## Vocabulary
+There's a fair amount of specific vocabulary, on [git](https://git-scm.com/docs/gitglossary) and [github](https://docs.github.com/en/github/getting-started-with-github/github-glossary).
+ 
+## Graphical interface
 Github provides a fairly intuitive user interface, from which you can view files, issues, PR etc. 
 
-### Committing a change
+### Project level buttons
+You may : 
+* watch the project: this corresponds to high level notifications, but you can also choose to follow specific issue if you want to avoid to much distraction
+* star it: it measures the "popularity" of the project. A star is always appreciated.
+* fork: use this when you want to clone the project into your own personal repository.
+
+### Tabulations
+This means that the most common operations can already be managed through their web interface, most actions are available through the tabulations on the top of the screen.
+
+In particular, you'be using the following tabs:
+
+* Code: it's where you find the source files on which commits are made, especially draft-ietf-gnap-core-protocol.md which is the document that gets edited. The readme file explains how you can build locally the project (useful to generate locally an HTML version; please note that derived files are not committed to the repo)
+
+* Issues: that's most likely the place where you'll spend most of your time. You can search for issues (through text search or based on tags), participate in the discussion by commenting one issue, open new issues (look for the green button). Please also note that you can subscribe to issues, to be notified when there a new comment.
+
+* Pull requests: that's where changes to draft-ietf-gnap-core-protocol.md are proposed and reviewed. If rough consensus is achieved, the change will be merged with the previous version, on the main branch.
+
+## Participating in discussions (issues and PRs)
+
+Here again participating in discussions generally requires little knowledge of git or github.
+
+### Commenting on existing open issues
+You first need to be logged-in and open an issue. Each issue is assigned a specific URL and identifier. It also has a title, and a follow-up discussion.
+You can comment through the text editor. Remember that it is based on markdown, so you have shortcuts to reference other issues (#), other users (@), link to URLs, etc. 
+You can edit your comment if necessary. 
+
+### Creating a new issue
+Remember that general discussion should be on the IETF mailing list. It's often a better process to first discuss your concerns there, before opening new issues. 
+But once you clarified what you expect, feel free to open a new issue:
+* Please check first that it doesn't exist already, before you create a new issue. 
+* Please be as specific as possible.
+
+## Committing a change
+
+### PR process
+Committing a change proposal doesn't mean it will be accepted. Your proposal gets into a workflow called PR (pull request). After this review, changes may be merged into the core specification, and the related issues and PR are closed. The editors are the one managing this workflow to make sure the text remains consistent, and systematically inform the members of the working group via the IETF mailing list.
+
+### Command line instructions
+The process for committing a change requires the use of the github CLI. 
+
+## Temporary HTML preview / official drafts
+The editors have put an automatic process in place that uses github actions. Each commit will spawn a new build process, so that the markdown file renders an HTML preview deployed on netlify. This is for convenience only. 
+Please only refer to official drafts (published on https://datatracker.ietf.org/wg/gnap/documents/) in your issues or mails.
 
 ## Reference documents
 
 * Scott Chacon's [git internals](https://github.com/pluralsight/git-internals-pdf/raw/master/drafts/peepcode-git.pdf) remains highly relevant.
 * Made a command mistake? [ohshitgit](https://ohshitgit.com/) might ease your pain.
+* Github training [manual](https://githubtraining.github.io/training-manual/#/)
