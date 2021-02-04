@@ -74,8 +74,8 @@ Committing a change proposal doesn't mean it will be accepted. Your proposal get
 ### Command line instructions
 The process for committing a change requires the use of the CLI (see dependencies). 
 
-1. To make sure you don't break anything, please [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project into a personal github repository (https://github.com/<YourUserName>/gnap-core-protocol)
-2. clone it locally (i.e. on your computer) 'git clone https://github.com/<YourUserName>/gnap-core-protocol'
+1. To make sure you don't break anything, please [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project into a personal github repository (https://github.com/YourUserName/gnap-core-protocol)
+2. clone it locally (i.e. on your computer) 'git clone https://github.com/YourUserName/gnap-core-protocol'
 3. create a new branch (ideally name it so that it is clear which issue is concerned, like issue_XXX, XXX being its number) 'git checkout -b issue_XXX' 
 4. create a new remote for the upstream repo 'git remote add upstream https://github.com/ietf-wg-gnap/gnap-core-protocol'
 4. make the changes to the specification, using your prefered editor
@@ -83,6 +83,7 @@ The process for committing a change requires the use of the CLI (see dependencie
 6. commit the changes using git add / git commit -m 
 7. push to create the PR 'git push -u origin issue_XXX'
 
+It will appear in the Pull request tabulation, so that people can comment. You may also allocate specific reviewers to your PR.
 If people make comments that you want to take into account, you can commit the changes again and they will appear in the PR. 
 
 Before working on your next PR, you can [refresh the forked repository](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) and follow the steps again.
