@@ -68,12 +68,12 @@ Github provides tools to make diffs between versions, in [green ++ and red --](h
 
 The editors of the PR may commit new changes to take into account those feedbacks, in which case new versions of the files will appear. When consensus is achieved, the PR will be flaged as pending merged, and merged after 7 days if no further comment is made.
 
-Note: editorial PRs (i.e. that don't change the requirements) may follow a lighter process.
-
 ## Committing a change
 
 ### PR process
 Committing a change proposal doesn't mean it will be accepted. Your proposal gets into a workflow called PR (pull request). After this review, changes may be merged into the core specification, and the related issues and PR are closed. The editors are the one managing this workflow to make sure the text remains consistent, and systematically inform the members of the working group via the IETF mailing list.
+
+Note: editorial PRs (i.e. that don't change the requirements) may follow a lighter process.
 
 ### Command line instructions
 The process for committing a change requires the use of the CLI (see dependencies). 
