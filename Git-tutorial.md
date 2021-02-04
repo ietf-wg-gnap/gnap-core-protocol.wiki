@@ -44,7 +44,7 @@ Here again participating in discussions generally requires little knowledge of g
 
 ### Commenting on existing open issues
 You first need to be logged-in and open an issue. Each issue is assigned a specific URL and identifier. It also has a title, and a follow-up discussion.
-You can comment through the text editor. Remember that it is based on markdown, so you have shortcuts to reference other issues (#), other users (@), link to URLs ([desc](link)), etc. Please refer to the [styling guide for more information](https://guides.github.com/features/mastering-markdown/).
+You can comment through the text editor. Remember that it is based on markdown, so you have shortcuts to reference other issues (#), other users (@), link to URLs, etc. Please refer to the [styling guide for more information](https://guides.github.com/features/mastering-markdown/).
 
 You can edit your comment if necessary. 
 
