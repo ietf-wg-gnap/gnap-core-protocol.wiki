@@ -2,8 +2,6 @@ This wiki is dedicated to the GNAP terminology. It is intended as an overview on
 
 Feedback is most welcome but here is not the place for detailed discussions, which are to be handled through the IETF mailing list (for full proposals) or dedicated github issues (for specific terms/definitions). See the related [issue #29](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/29) for more context. 
 
-Ultimately we'll convert the output of that work into the core document (after a PR process). 
-
 # The goal
 The editors would expect that we can settle relatively quickly on the terms to be used in the spec, since it provides a conceptual basis. And we also need to get going on the core of the spec. 
 
