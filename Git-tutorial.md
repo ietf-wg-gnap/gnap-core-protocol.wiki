@@ -21,6 +21,8 @@ See [building instructions](https://github.com/ietf-wg-gnap/gnap-core-protocol#b
 
 ## Vocabulary
 There's a fair amount of specific vocabulary, on [git](https://git-scm.com/docs/gitglossary) and [github](https://docs.github.com/en/github/getting-started-with-github/github-glossary).
+
+The terms which are most important: issue, PR (pull request), clone/fork, commit, branch.
  
 ## Graphical interface
 Github provides a fairly intuitive user interface, from which you can view files, issues, PR etc. 
@@ -36,7 +38,7 @@ This means that the most common operations can already be managed through their 
 
 In particular, you'be using the following tabs:
 
-* Code: it's where you find the source files on which commits are made, especially draft-ietf-gnap-core-protocol.md which is the document that gets edited. The readme file explains how you can build locally the project (useful to generate locally an HTML version; please note that derived files are not committed to the repo)
+* Code: it's where you find the source files on which commits are made, especially draft-ietf-gnap-core-protocol.md which is the document that gets edited. The readme file explains how you can build locally the project (useful to generate locally an HTML version; please note that derived files are not committed to the repo). For a more advanced usage, you can view a specific version based on branches (main being the official one, but there can be branches dedicated to a specific work) or tags (to refer to a specific version).
 
 * Issues: that's most likely the place where you'll spend most of your time. You can search for issues (through text search or based on tags), participate in the discussion by commenting one issue, open new issues (look for the green button). Please also note that you can subscribe to issues, to be notified when there a new comment.
 
