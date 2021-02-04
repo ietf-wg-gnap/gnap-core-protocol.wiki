@@ -68,6 +68,8 @@ Github provides tools to make diffs between versions, in [green ++ and red --](h
 
 The editors of the PR may commit new changes to take into account those feedbacks, in which case new versions of the files will appear. When consensus is achieved, the PR will be flaged as pending merged, and merged after 7 days if no further comment is made.
 
+Note: editorial PRs (i.e. that don't change the requirements) may follow a lighter process.
+
 ## Committing a change
 
 ### PR process
