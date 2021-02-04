@@ -1,8 +1,10 @@
 # Git tutorial 
 This page is here to help you participate in the GNAP project. 
-Git is a versioning control system that helps when many contributors work simultaneously on a project. Github is a centralized service (managed by Microsoft) built on top of git and that provides ergonomic tooling, especially for issue management. It also allow a better governance of the project, as it allows transparency in the design decisions, based on an extensive auditing trail (all commits are versioned). 
+Git is a versioning control system that helps when many contributors work simultaneously on a project. Github is a centralized service (managed by Microsoft) built on top of git and that provides ergonomic tooling, especially for issue management. 
 
 How github is used within the group -> To be completed by chairs 
+
+Our goal is to provide a better governance of the project, as git allows transparency in the design decisions, based on an extensive auditing trail (all commits are versioned). Github is very useful to search within issues and organize the work items.
 
 Please note that our use of github is simplified, as we have one main file called draft-ietf-gnap-core-protocol.md where changes are made. We don't detail all the possibilities provided by git or github.
 
