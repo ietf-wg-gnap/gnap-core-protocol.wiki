@@ -48,11 +48,13 @@ In particular, you'be using the following tabs:
 
 Here again participating in discussions generally requires little knowledge of git or github.
 
-### Commenting on existing open issues
+### Commenting on open issues
 You first need to be logged-in and open an issue. Each issue is assigned a specific URL and identifier. It also has a title, and a follow-up discussion.
 You can comment through the text editor. Remember that it is based on markdown, so you have shortcuts to reference other issues (#), other users (@), link to URLs, etc. Please refer to the [styling guide for more information](https://guides.github.com/features/mastering-markdown/).
 
 You can edit your comment if necessary. 
+
+The editors manage the status of the issue, and gather consensus before closing. When closed, there should be a really good reason to reopen, so please contact the editors first.
 
 ### Creating a new issue
 Remember that general discussion should be on the IETF mailing list. It's often a better process to first discuss your concerns there, before opening new issues. 
