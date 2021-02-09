@@ -91,7 +91,7 @@ The process for committing a change requires the use of the CLI (see dependencie
 1. Build locally the HTML and check that the file displays correctly using ```docker-compose up``` or ```./build.sh```
 1. Commit the changes using ```git add draft-ietf-gnap-core-protocol.md``` and ```git commit -m```
 1. Push the new branch to your fork on GitHub ```git push -u origin token-request-format```
-1. Nagivate to your fork (https://github.com/YourUserName/gnap-core-protocol) and create a pull request against the working group's repository; this will be the default option from GitHub
+1. Nagivate to your fork (https://github.com/YourUserName/gnap-core-protocol) and create a pull request against the working group's repository on branch ietf-wg-gnap:main; this will be the default option from GitHub
 
 It will appear in the Pull request tab, so that people can comment. You may also allocate specific reviewers to your PR.
 If people make comments that you want to take into account, you can commit the changes again and they will appear in the PR. 
