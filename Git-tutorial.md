@@ -87,7 +87,7 @@ The process for committing a change requires the use of the CLI (see dependencie
 1. Create a new branch, ideally name it so that it is clear what is being addressed, like "token request formatting" as "token-request-format" in this example) ```git checkout -b token-request-format upstream/main``` 
 1. Make the changes to the specification, using your preferred editor
 1. Build locally the HTML and check that the file displays correctly using ```docker-compose up``` or ```./build.sh```
-1. Commit the changes using ```git add``` and ```git commit -m```
+1. Commit the changes using ```git add draft-ietf-gnap-core-protocol.md``` and ```git commit -m```
 1. Push the new branch to your fork on GitHub ```git push -u origin token-request-format```
 1. Nagivate to your fork (https://github.com/YourUserName/gnap-core-protocol) and create a pull request against the working group's repository; this will be the default option from GitHub
 
