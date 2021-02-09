@@ -6,6 +6,8 @@ Our goal is to provide a better governance of the project, as git allows transpa
 
 Please note that our use of github is simplified, as we have one main file called draft-ietf-gnap-core-protocol.md where changes are made. We don't detail all the possibilities provided by git or github.
 
+The proposed workflow is specific to our use case within the IETF working group.
+
 ## Dependencies
 
 ### Github account (mandatory)
