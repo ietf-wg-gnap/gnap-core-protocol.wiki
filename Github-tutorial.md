@@ -1,4 +1,4 @@
-# Github tutorial 
+# Github tutorial for GNAP participants
 This page is here to help you participate in the GNAP project. 
 Git is a versioning control system that helps when many contributors work simultaneously on a project. Github is a centralized service (managed by Microsoft) built on top of git and that provides ergonomic tooling, especially for issue management. 
 
@@ -80,7 +80,7 @@ Note: editorial PRs (i.e. that don't change the requirements) may follow a light
 ### Command line instructions
 The process for committing a change requires the use of the CLI (see dependencies). 
 
-1. To make sure you don't break anything, please [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project into a personal github repository (https://github.com/YourUserName/gnap-core-protocol)
+1. To make sure you have the permissions, please [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project into a personal github repository (https://github.com/YourUserName/gnap-core-protocol)
 1. Clone it locally (i.e. on your computer) ```git clone https://github.com/YourUserName/gnap-core-protocol```
 1. Create a new remote for the upstream repo ```git remote add upstream https://github.com/ietf-wg-gnap/gnap-core-protocol```
 1. Fetch updates with ```git fetch upstream```; the first time you clone the repository, this won't change anything, but this step ensures that you are working against the latest version from the working group
