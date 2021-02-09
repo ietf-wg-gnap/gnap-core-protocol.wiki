@@ -1,4 +1,4 @@
-# Git tutorial 
+# Github tutorial 
 This page is here to help you participate in the GNAP project. 
 Git is a versioning control system that helps when many contributors work simultaneously on a project. Github is a centralized service (managed by Microsoft) built on top of git and that provides ergonomic tooling, especially for issue management. 
 
