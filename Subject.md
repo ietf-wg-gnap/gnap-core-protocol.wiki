@@ -13,6 +13,7 @@
 - [ ] [scope of subject identifiers](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/75)
 - [ ] [user information request items](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/43)
 - [ ] [use of identifiers as communication channels](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/42)
+- [ ] [assertion format names](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/41)
 - [ ] [bad use of subject identifier](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/16)
 
 
