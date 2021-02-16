@@ -14,6 +14,8 @@
 - [ ] [user information request items](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/43)
 - [ ] [use of identifiers as communication channels](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/42)
 - [ ] [assertion format names](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/41)
+- [ ] [AS Validation of RC-presented assertions](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/49)
+- [ ] [user identification items](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/50)
 - [ ] [bad use of subject identifier](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/16)
 
 
