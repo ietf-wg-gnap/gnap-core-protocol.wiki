@@ -18,9 +18,6 @@
 - [ ] [user identification items](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/50)
 - [ ] [bad use of subject identifier](https://github.com/ietf-wg-gnap/gnap-core-protocol/issues/16)
 
-
-There's also a PR [sub_id json object](https://github.com/ietf-wg-gnap/gnap-core-protocol/pull/177)
-
 ### Where is it used in the spec?
 Currently the sub_id requirements are detailed in request [2.2](https://www.ietf.org/archive/id/draft-ietf-gnap-core-protocol-03.html#section-2.2) / [2.4](https://www.ietf.org/archive/id/draft-ietf-gnap-core-protocol-03.html#section-2.4) and response [3.4](https://www.ietf.org/archive/id/draft-ietf-gnap-core-protocol-03.html#section-3.4)
 
