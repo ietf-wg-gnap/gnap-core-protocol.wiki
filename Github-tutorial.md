@@ -84,7 +84,7 @@ The process for committing a change requires the use of the CLI (see dependencie
 
 1. To make sure you have the permissions, please [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project into a personal github repository (https://github.com/YourUserName/gnap-core-protocol)
 1. Clone it locally (i.e. on your computer) ```git clone https://github.com/YourUserName/gnap-core-protocol```
-1. Create a new remote for the upstream repo ```git remote add upstream https://github.com/ietf-wg-gnap/gnap-core-protocol```
+1. Get into your local directory `gnap-core-protocol` and create a new remote for the upstream repo ```git remote add upstream https://github.com/ietf-wg-gnap/gnap-core-protocol```
 1. Fetch updates with ```git fetch upstream```; the first time you clone the repository, this won't change anything, but this step ensures that you are working against the latest version from the working group
 1. Create a new branch, ideally name it so that it is clear what is being addressed, like "token request formatting" as "token-request-format" in this example) ```git checkout -b token-request-format upstream/main``` 
 1. Make the changes to the specification, using your preferred editor
