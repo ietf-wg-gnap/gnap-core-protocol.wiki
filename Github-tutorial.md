@@ -87,7 +87,7 @@ The process for committing a change requires the use of the CLI (see dependencie
 1. Get into your local directory `gnap-core-protocol` and create a new remote for the upstream repo ```git remote add upstream https://github.com/ietf-wg-gnap/gnap-core-protocol```
 1. Fetch updates with ```git fetch upstream```; the first time you clone the repository, this won't change anything, but this step ensures that you are working against the latest version from the working group
 1. Create a new branch, ideally name it so that it is clear what is being addressed, like "token request formatting" as "token-request-format" in this example) ```git checkout -b token-request-format upstream/main``` 
-1. Make the changes to the specification, using your preferred editor
+1. Make the changes to the specification, using your preferred editor. Check that you apply editor's config (or apply eclint fix).
 1. Build locally the HTML and check that the file displays correctly using ```docker-compose up``` or ```./build.sh```
 1. Commit the changes using ```git add draft-ietf-gnap-core-protocol.md``` and ```git commit -m``` with a detailed comment
 1. Push the new branch to your fork on GitHub ```git push -u origin token-request-format```
