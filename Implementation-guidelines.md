@@ -2,6 +2,8 @@ Where we'll describe everything related to implementations
 
 # JSON schema
 
+## Schema for the GNAP request
+
 ```
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -333,3 +335,5 @@ Where we'll describe everything related to implementations
 
 
 ```
+
+## Schema for the GNAP response
