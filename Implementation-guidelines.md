@@ -7,7 +7,7 @@ Where we'll describe everything related to implementations
 ```
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.com/gnap.schema.json",
+  "$id": "https://example.com/gnap.req.schema.json",
   "title": "request",
   "type": "object",
   "required": [
