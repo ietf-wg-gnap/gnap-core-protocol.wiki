@@ -2,6 +2,8 @@ Where we'll describe everything related to implementations
 
 # JSON schema
 
+Note : this will need some extensive testing 
+
 ## Schema for the GNAP request
 
 ```
