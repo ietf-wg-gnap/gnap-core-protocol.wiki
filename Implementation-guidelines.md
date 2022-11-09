@@ -339,3 +339,198 @@ Note : this will need some extensive testing
 ```
 
 ## Schema for the GNAP response
+
+```
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/gnap.res.schema.json",
+  "title": "response",
+  "type": "object",
+  "properties": {
+    "access_token": {
+        "type",
+        "required": [
+            "access"
+        ],
+        "properties": {
+            "access": {
+                "type": "array"
+                "items": {
+                    "type": [
+                        "object",
+                        "string"
+                    ],
+                    "required": [
+                        "type"
+                    ],
+                    "properties": {
+                        "type": {
+                            "type": "string",
+                            "examples": [ "photo-api" ]
+                        },
+                        "actions": {
+                            "type": "array",
+                            "items": {
+                                "type": "string",
+                                "examples": [ "read", "write" ]
+                            }
+                        },
+                        "locations": {
+                            "type": "array",
+                            "items": {
+                                "type": "string",
+                                "examples": [ "https://server.example.net/" ]
+                            }
+                        },
+                        "datatypes": {
+                            "type": "array",
+                            "items": {
+                                "type": "string",
+                                "examples": [ "images", "metadata" ]
+                            }
+                        },
+                        "identifier": {
+                            "type": "string"
+                        },
+                        "privileges": {
+                            "type": "array",
+                            "items": {
+                                "type": "string",
+                                "examples": [ "admin" ]
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "continue": {
+        "type": "object",
+        "required": [
+            "uri",
+            "access_token"
+        ],
+        "properties": {
+            "uri": {
+                "type": "string"
+            },
+            "wait": {
+                "type": "integer",
+                "minimum": 0
+            },
+            "access_token": {
+                "type": "object",
+                "$ref": "#/access_token"
+            }
+        },
+    },
+    "interact": {
+        "type": "object",
+        "properties" : {
+            "redirect": {
+                "type": "string"
+            },
+            "app": {
+                "type": "string"
+            },
+            "user_code": {
+                "type": "string"
+            },
+            "user_code_uri": {
+                "type": "string"
+            },
+            "finish": {
+                "type": "string"
+            },
+            "expires_in": {
+                "type": "integer",
+                "minimum": 0
+            }
+        }
+    },
+    "subject": {
+        "type": "object",
+        "properties": {
+            "sub_ids": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "required": [
+                        "format"
+                    ],
+                    "properties": {
+                        "format": {
+                            "type": "string",
+                            "enum": [
+                                "opaque",
+                                "iss_sub",
+                                "account",
+                                "email",
+                                "phone_number",
+                                "did"
+                            ]
+                        },
+                        "allOf": [
+                            {
+                            "if": {   "properties": { "subject_type": { "const": "account" } } },
+                            "then": { "properties": { "uri": { "type": "string" } }, "required": [ "uri" ] }
+                            },
+                            {
+                            "if": {  "properties": { "subject_type": { "const": "email" } } },
+                            "then": {"properties": { "email": { "type": "string" } }, "required": [ "email" ] }
+                            },
+                            {
+                            "if": {  "properties": { "subject_type": { "const": "phone-number" } } },
+                            "then": {"properties": { "phone_number": { "type": "string" } }, "required": [ "phone_number" ] }
+                            },
+                            {
+                            "if": {  "properties": { "subject_type": { "const": "iss-sub" } } },
+                            "then": {"properties": { "iss": { "type": "string" }, "sub": { "type": "string" } }, "required": ["uri","sub"] }
+                            },
+                            {
+                            "if": {  "properties": { "subject_type": { "const": "opaque" } } },
+                            "then": {"properties": { "id": { "type": "string" } }, "required": [ "id" ] }
+                            },
+                            {
+                            "if": {  "properties": { "subject_type": { "const": "did" } } },
+                            "then": {"properties": { "url": { "type": "string" } }, "required": [ "url" ] }
+                            }
+                        ]
+                    }
+                }
+            },
+            "assertions": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "required": [
+                        "format",
+                        "value"
+                    ],
+                    "properties": {
+                        "format": {
+                            "type": "string"
+                        },
+                        "value": {
+                            "type": "string"
+                        }
+                    }
+                },
+            },
+            "updated_at": {
+                "type": "string"
+            }
+        }
+    },
+    "instance_id": {
+        "type": "string"
+    },
+    "error": {
+        "type": [
+            "object",
+            "string"
+        ]
+    }
+  }
+}
+```
